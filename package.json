@@ -2,7 +2,7 @@
   "name": "knowme",
   "private": true,
   "version": "1.0.0",
-  "description": "KnowMe — a mobile-first 'How well do you know me?' quiz MVP",
+  "description": "HowWell — a mobile-first 'How well do you know me?' quiz MVP",
   "workspaces": [
     "server",
     "client"

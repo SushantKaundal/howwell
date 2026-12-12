@@ -1,8 +1,8 @@
-# KnowMe — "How well do you know me?" quiz (MVP)
+# HowWell — "How well do you know me?" quiz (MVP)
 
 A mobile-first viral quiz. A creator answers 10 questions about themselves and shares a link. Friends guess the answers, get a score and join a leaderboard, and are then invited to create their own quiz. There is no sign-up, email or payment.
 
-> **KnowMe** is a temporary working brand. Change it in [`client/src/config/brand.js`](client/src/config/brand.js) (it is also injected into `index.html`). Domain and trademark availability have **not** been verified.
+> **HowWell** (https://howwell.in). Change the brand name in [`client/src/config/brand.js`](client/src/config/brand.js) (it is also injected into `index.html`).
 
 ## Stack
 
@@ -60,8 +60,8 @@ If `MONGODB_URI` is empty and `NODE_ENV` is not `production`, the API starts an 
 | --- | --- | --- | --- |
 | `PORT` | no | `3900` | |
 | `MONGODB_URI` | **prod** | `mongodb+srv://…` | Empty in dev → in-memory DB |
-| `CLIENT_ORIGIN` | **prod** | `https://knowme.example` | Comma-separated CORS allow-list (exact origins) |
-| `PUBLIC_BASE_URL` | **prod** | `https://knowme.example` | Used to build share URLs |
+| `CLIENT_ORIGIN` | **prod** | `https://howwell.in` | Comma-separated CORS allow-list (exact origins) |
+| `PUBLIC_BASE_URL` | **prod** | `https://howwell.in` | Used to build share URLs |
 | `NODE_ENV` | **prod** | `production` | |
 | `TRUST_PROXY` | behind proxy | `1` | Needed for correct per-IP rate limits on Render/Railway |
 | `RATE_LIMIT_CREATE_PER_HOUR` | no | `20` | Quiz creations per IP per hour |
@@ -72,7 +72,7 @@ If `MONGODB_URI` is empty and `NODE_ENV` is not `production`, the API starts an 
 
 | Variable | Required | Example |
 | --- | --- | --- |
-| `VITE_API_BASE_URL` | **prod** | `https://api.knowme.example/api/v1` |
+| `VITE_API_BASE_URL` | **prod** | `https://howwell.in/api/v1` |
 | `VITE_GA_MEASUREMENT_ID` | no | `G-XXXXXXX`. Analytics is a no-op when empty. |
 
 Never commit `.env` files (they are git-ignored).
