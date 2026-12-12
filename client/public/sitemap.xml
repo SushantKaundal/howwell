@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Replace https://example.com with the production domain before launch. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://example.com/</loc></url>
-  <url><loc>https://example.com/friendship-quiz</loc></url>
-  <url><loc>https://example.com/best-friend-quiz</loc></url>
-  <url><loc>https://example.com/couple-quiz</loc></url>
-  <url><loc>https://example.com/privacy</loc></url>
-  <url><loc>https://example.com/terms</loc></url>
+  <url><loc>https://howwell.in/</loc></url>
+  <url><loc>https://howwell.in/friendship-quiz</loc></url>
+  <url><loc>https://howwell.in/best-friend-quiz</loc></url>
+  <url><loc>https://howwell.in/couple-quiz</loc></url>
+  <url><loc>https://howwell.in/privacy</loc></url>
+  <url><loc>https://howwell.in/terms</loc></url>
 </urlset>

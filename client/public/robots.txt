@@ -2,5 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /manage/
 Disallow: /q/
-# Update the sitemap URL once the production domain is chosen.
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://howwell.in/sitemap.xml
