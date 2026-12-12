@@ -1,0 +1,20 @@
+# Render blueprint for the API (verify current Render plans/limits before use).
+services:
+  - type: web
+    name: knowme-api
+    runtime: node
+    plan: free
+    buildCommand: npm ci --workspace=server --include-workspace-root=false
+    startCommand: npm start --workspace=server
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TRUST_PROXY
+        value: "1"
+      - key: MONGODB_URI
+        sync: false
+      - key: CLIENT_ORIGIN
+        sync: false
+      - key: PUBLIC_BASE_URL
+        sync: false

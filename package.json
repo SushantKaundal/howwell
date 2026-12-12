@@ -1,0 +1,33 @@
+{
+  "name": "knowme",
+  "private": true,
+  "version": "1.0.0",
+  "description": "KnowMe — a mobile-first 'How well do you know me?' quiz MVP",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c magenta,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm start -w server",
+    "test": "npm test -w server && npm test -w client",
+    "test:e2e": "playwright test",
+    "lint": "eslint .",
+    "seed": "npm run seed -w server",
+    "validate:questions": "npm run validate:questions -w server"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.0",
+    "concurrently": "^10.1.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.15.0"
+  },
+  "type": "module"
+}
